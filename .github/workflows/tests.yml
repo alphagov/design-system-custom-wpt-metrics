@@ -5,6 +5,8 @@ on:
     branches: ['main']
   pull_request:
 
+permissions: {}
+
 jobs:
   build:
     name: Run linter and tests
